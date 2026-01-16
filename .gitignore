@@ -1,0 +1,4 @@
+node_modules
+.pnpm-store
+public/data
+.DS_Store
